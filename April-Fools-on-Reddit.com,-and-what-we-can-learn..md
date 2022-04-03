@@ -4,6 +4,11 @@ Places is a group joke where each visitor can change a single pixel of a large b
 
 Here is a link: https://www.reddit.com/r/place/
 
+Here is a snapshot in time of 2017:
+
+And a section of 2022:
+
+
 As you can see, people have banded together to draw actual things on the bitmap. Others try to overtake the area with another idea. All out wars are breaking out because the height and width are fixed, leading to scarce resources. In this case, number of changes per person, and real estate.
 
 We can learn from this.
